@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4A4743"/>
+      <stop offset="1" stop-color="#1a1917"/>
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="8" fill="url(#tBg)"/>
+  <text
+    x="3"
+    y="28"
+    font-family="'Arial Black', 'Arial Bold', Arial, sans-serif"
+    font-weight="900"
+    font-size="19"
+    letter-spacing="-0.5"
+  >
+    <tspan fill="#FFFFFF">S</tspan><tspan fill="#D4AF37">B</tspan>
+  </text>
+  <rect x="3" y="31.5" width="30" height="2" rx="1" fill="#D4AF37" fill-opacity="0.65"/>
+</svg>
